@@ -1,0 +1,1 @@
+Welcome to the progetto_programmazione_ad_oggetti_java wiki!
